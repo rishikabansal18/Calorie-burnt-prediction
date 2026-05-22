@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts (optional — uncomment to exclude large files)
+# models/best_model.pkl
+
+# Data (don't commit raw CSVs if large)
+data/exercise.csv
+data/calories.csv
+
+# Plots (auto-generated)
+plots/
+
+# OS
+.DS_Store
+Thumbs.db
